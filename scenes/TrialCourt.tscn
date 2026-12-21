@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[node name="TrialCourt" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="Tutor" type="Marker3D" parent="."]
+position = Vector3(0, 0, -8)
+
+[node name="Ring" type="Marker3D" parent="."]
+position = Vector3(0, 0, -18)
+
+[node name="A" type="Marker3D" parent="."]
+position = Vector3(-5, 0, -23)
+
+[node name="B" type="Marker3D" parent="."]
+position = Vector3(5, 0, -25)
+
+[node name="C" type="Marker3D" parent="."]
+position = Vector3(-3, 0, -30)
+
+[node name="D" type="Marker3D" parent="."]
+position = Vector3(5, 0, -34)
+
+[node name="E" type="Marker3D" parent="."]
+position = Vector3(-5, 0, -34)
+
+[node name="F" type="Marker3D" parent="."]
+position = Vector3(0, 0, -29)
+
+[node name="Trade" type="Marker3D" parent="."]
+position = Vector3(10, 0, -43)
+
+[node name="Exit" type="Marker3D" parent="."]
+position = Vector3(0, 0, -56)
+

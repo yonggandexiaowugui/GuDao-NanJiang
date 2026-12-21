@@ -1,0 +1,214 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M2"]
+albedo_color = Color(0.4666666666666667,0.5176470588235295,0.5450980392156862,1)
+
+[sub_resource type="StandardMaterial3D" id="M3"]
+albedo_color = Color(0.4196078431372549,0.5137254901960784,0.5019607843137255,1)
+
+[sub_resource type="StandardMaterial3D" id="M4"]
+albedo_color = Color(0.8431372549019608,0.6549019607843137,0.37254901960784315,1)
+
+[sub_resource type="StandardMaterial3D" id="M5"]
+albedo_color = Color(0.2980392156862745,0.6666666666666666,0.6823529411764706,1)
+
+[node name="BambooTrail" type="Node3D"]
+
+[node name="Forest" type="Node3D" parent="."]
+
+[node name="Divide" type="CSGBox3D" parent="Forest"]
+position = Vector3(0, 2.5, -37)
+size = Vector3(10, 5, 24)
+material = SubResource("M2")
+use_collision = true
+
+[node name="Bank-1" type="CSGBox3D" parent="Forest"]
+position = Vector3(-15, 1.5, -36)
+size = Vector3(6, 3, 30)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_0" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 2.5, -22)
+size = Vector3(0.45, 5, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_1" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 3.0, -25)
+size = Vector3(0.45, 6, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_2" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 3.5, -28)
+size = Vector3(0.45, 7, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_3" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 4.0, -31)
+size = Vector3(0.45, 8, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_4" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 2.5, -34)
+size = Vector3(0.45, 5, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_5" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 3.0, -37)
+size = Vector3(0.45, 6, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_6" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 3.5, -40)
+size = Vector3(0.45, 7, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_7" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 4.0, -43)
+size = Vector3(0.45, 8, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_8" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 2.5, -46)
+size = Vector3(0.45, 5, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo-1_9" type="CSGBox3D" parent="Forest"]
+position = Vector3(-11.8, 3.0, -49)
+size = Vector3(0.45, 6, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bank1" type="CSGBox3D" parent="Forest"]
+position = Vector3(15, 1.5, -36)
+size = Vector3(6, 3, 30)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_0" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 2.5, -22)
+size = Vector3(0.45, 5, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_1" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 3.0, -25)
+size = Vector3(0.45, 6, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_2" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 3.5, -28)
+size = Vector3(0.45, 7, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_3" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 4.0, -31)
+size = Vector3(0.45, 8, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_4" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 2.5, -34)
+size = Vector3(0.45, 5, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_5" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 3.0, -37)
+size = Vector3(0.45, 6, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_6" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 3.5, -40)
+size = Vector3(0.45, 7, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_7" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 4.0, -43)
+size = Vector3(0.45, 8, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_8" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 2.5, -46)
+size = Vector3(0.45, 5, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Bamboo1_9" type="CSGBox3D" parent="Forest"]
+position = Vector3(11.2, 3.0, -49)
+size = Vector3(0.45, 6, 0.45)
+material = SubResource("M3")
+use_collision = true
+
+[node name="Fork" type="CSGBox3D" parent="Forest"]
+position = Vector3(0, 0.006, -22)
+size = Vector3(18, 0.012, 1.4)
+material = SubResource("M4")
+use_collision = false
+
+[node name="West" type="CSGBox3D" parent="Forest"]
+position = Vector3(-8, 0.006, -38)
+size = Vector3(1.5, 0.012, 31)
+material = SubResource("M4")
+use_collision = false
+
+[node name="East" type="CSGBox3D" parent="Forest"]
+position = Vector3(8, 0.006, -38)
+size = Vector3(1.5, 0.012, 31)
+material = SubResource("M5")
+use_collision = false
+
+[node name="Join" type="CSGBox3D" parent="Forest"]
+position = Vector3(0, 0.006, -54)
+size = Vector3(17, 0.012, 1.5)
+material = SubResource("M4")
+use_collision = false
+
+[node name="WestRidge" type="CSGBox3D" parent="Forest"]
+position = Vector3(-10.8, 2.0, -36)
+size = Vector3(3.4, 4, 11)
+material = SubResource("M2")
+use_collision = true
+
+[node name="EastRock" type="CSGBox3D" parent="Forest"]
+position = Vector3(6, 0.75, -32)
+size = Vector3(2.5, 1.5, 5)
+material = SubResource("M3")
+use_collision = true
+
+[node name="EastRock2" type="CSGBox3D" parent="Forest"]
+position = Vector3(10, 0.75, -43)
+size = Vector3(3, 1.5, 4)
+material = SubResource("M3")
+use_collision = true
+
+[node name="WestLabel" type="Label3D" parent="Forest"]
+position = Vector3(-8,2.5,-25)
+billboard = 1
+pixel_size = 0.013
+text = "原著回顾"
+font_size = 48
+outline_size = 12
+
+[node name="EastLabel" type="Label3D" parent="Forest"]
+position = Vector3(8,2.5,-25)
+billboard = 1
+pixel_size = 0.013
+text = "自由对练"
+font_size = 48
+outline_size = 12
+

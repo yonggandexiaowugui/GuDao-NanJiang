@@ -1,0 +1,152 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M1"]
+albedo_color = Color(0.8274509803921568,0.8470588235294118,0.8392156862745098,1)
+
+[sub_resource type="StandardMaterial3D" id="M2"]
+albedo_color = Color(0.4666666666666667,0.5176470588235295,0.5450980392156862,1)
+
+[sub_resource type="StandardMaterial3D" id="M4"]
+albedo_color = Color(0.8431372549019608,0.6549019607843137,0.37254901960784315,1)
+
+[sub_resource type="StandardMaterial3D" id="M6"]
+albedo_color = Color(0.5294117647058824,0.3568627450980392,0.3137254901960784,1)
+
+[node name="Village" type="Node3D"]
+
+[node name="Academy" type="Node3D" parent="."]
+
+[node name="School" type="CSGBox3D" parent="Academy"]
+position = Vector3(0, 2.0, 5)
+size = Vector3(14, 4, 4)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Beam" type="CSGBox3D" parent="Academy"]
+position = Vector3(0, 3.5999999999999996, 2.9)
+size = Vector3(15, 0.6, 0.6)
+material = SubResource("M6")
+use_collision = true
+
+[node name="Name" type="Label3D" parent="Academy"]
+position = Vector3(0,3,2.5)
+billboard = 1
+pixel_size = 0.013
+text = "学  堂"
+font_size = 48
+outline_size = 12
+
+[node name="Street" type="CSGBox3D" parent="Academy"]
+position = Vector3(0, 0.006, -10)
+size = Vector3(3, 0.012, 24)
+material = SubResource("M4")
+use_collision = false
+
+[node name="Market" type="Node3D" parent="."]
+
+[node name="House-1_0" type="CSGBox3D" parent="Market"]
+position = Vector3(-10, 2.0, -2)
+size = Vector3(9, 4, 6)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Roof-1_0" type="CSGBox3D" parent="Market"]
+position = Vector3(-10, 4.225, -2)
+size = Vector3(10, 0.45, 7)
+material = SubResource("M2")
+use_collision = true
+
+[node name="House-1_1" type="CSGBox3D" parent="Market"]
+position = Vector3(-10, 2.5, -10)
+size = Vector3(9, 5, 6)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Roof-1_1" type="CSGBox3D" parent="Market"]
+position = Vector3(-10, 5.225, -10)
+size = Vector3(10, 0.45, 7)
+material = SubResource("M2")
+use_collision = true
+
+[node name="Stall-1" type="CSGBox3D" parent="Market"]
+position = Vector3(-4, 0.5, -10)
+size = Vector3(2, 1, 4)
+material = SubResource("M6")
+use_collision = true
+
+[node name="Wall-1" type="CSGBox3D" parent="Market"]
+position = Vector3(-11, 1.5, -17)
+size = Vector3(16, 3, 1)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Post-1" type="CSGBox3D" parent="Market"]
+position = Vector3(-3, 2.5, -17)
+size = Vector3(1, 5, 1.4)
+material = SubResource("M6")
+use_collision = true
+
+[node name="House1_0" type="CSGBox3D" parent="Market"]
+position = Vector3(10, 2.0, -2)
+size = Vector3(9, 4, 6)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Roof1_0" type="CSGBox3D" parent="Market"]
+position = Vector3(10, 4.225, -2)
+size = Vector3(10, 0.45, 7)
+material = SubResource("M2")
+use_collision = true
+
+[node name="House1_1" type="CSGBox3D" parent="Market"]
+position = Vector3(10, 2.5, -10)
+size = Vector3(9, 5, 6)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Roof1_1" type="CSGBox3D" parent="Market"]
+position = Vector3(10, 5.225, -10)
+size = Vector3(10, 0.45, 7)
+material = SubResource("M2")
+use_collision = true
+
+[node name="Stall1" type="CSGBox3D" parent="Market"]
+position = Vector3(4, 0.5, -10)
+size = Vector3(2, 1, 4)
+material = SubResource("M6")
+use_collision = true
+
+[node name="Wall1" type="CSGBox3D" parent="Market"]
+position = Vector3(11, 1.5, -17)
+size = Vector3(16, 3, 1)
+material = SubResource("M1")
+use_collision = true
+
+[node name="Post1" type="CSGBox3D" parent="Market"]
+position = Vector3(3, 2.5, -17)
+size = Vector3(1, 5, 1.4)
+material = SubResource("M6")
+use_collision = true
+
+[node name="Gate" type="CSGBox3D" parent="Market"]
+position = Vector3(0, 4.949999999999999, -17)
+size = Vector3(8, 0.7, 1.8)
+material = SubResource("M2")
+use_collision = true
+
+[node name="GateTitle" type="Label3D" parent="Market"]
+position = Vector3(0,4,-16)
+billboard = 1
+pixel_size = 0.013
+text = "后 山"
+font_size = 48
+outline_size = 12
+
+[node name="ShopTitle" type="Label3D" parent="Market"]
+position = Vector3(4,2.2,-10)
+billboard = 1
+pixel_size = 0.013
+text = "客  栈"
+font_size = 48
+outline_size = 12
+

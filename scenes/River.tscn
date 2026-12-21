@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[node name="River" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="Exit" type="Marker3D" parent="."]
+position = Vector3(0, 0, -56)
+

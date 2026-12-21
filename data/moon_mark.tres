@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gu_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "moon_mark"
+title = "月痕蛊"
+power = 18
+cost = 10
+reach = 20
+description = "二转，威力不变，射程二十米"

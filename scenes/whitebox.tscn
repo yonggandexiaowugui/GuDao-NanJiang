@@ -1,0 +1,90 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/whitebox.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/route_hud.gd" id="2"]
+
+
+[ext_resource type="PackedScene" path="res://scenes/Village.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/BambooTrail.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/HiddenCave.tscn" id="5"]
+
+[sub_resource type="StandardMaterial3D" id="M0"]
+albedo_color = Color(0.6352941176470588,0.6745098039215687,0.6901960784313725,1)
+
+[sub_resource type="StandardMaterial3D" id="M2"]
+albedo_color = Color(0.4666666666666667,0.5176470588235295,0.5450980392156862,1)
+
+[sub_resource type="StandardMaterial3D" id="M7"]
+albedo_color = Color(0.3254901960784314,0.3764705882352941,0.4117647058823529,1)
+
+[node name="RainTrail" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+
+[node name="View" type="Camera3D" parent="."]
+current = true
+
+[node name="Overlay" type="CanvasLayer" parent="."]
+
+[node name="Controls" type="Control" parent="Overlay"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("2")
+
+[node name="Bounds" type="Node3D" parent="."]
+
+[node name="Floor" type="CSGBox3D" parent="Bounds"]
+position = Vector3(0, -0.2, -32)
+size = Vector3(48, 0.4, 88)
+material = SubResource("M0")
+use_collision = true
+
+[node name="Edge-1" type="CSGBox3D" parent="Bounds"]
+position = Vector3(-19, 2.5, -32)
+size = Vector3(2, 5, 84)
+material = SubResource("M2")
+use_collision = true
+
+[node name="Edge1" type="CSGBox3D" parent="Bounds"]
+position = Vector3(19, 2.5, -32)
+size = Vector3(2, 5, 84)
+material = SubResource("M2")
+use_collision = true
+
+[node name="South" type="CSGBox3D" parent="Bounds"]
+position = Vector3(0, 2.5, 8)
+size = Vector3(38, 5, 2)
+material = SubResource("M2")
+use_collision = true
+
+[node name="North" type="CSGBox3D" parent="Bounds"]
+position = Vector3(0, 3.5, -73)
+size = Vector3(38, 7, 2)
+material = SubResource("M7")
+use_collision = true
+
+[node name="Village" parent="." instance=ExtResource("3")]
+
+[node name="BambooTrail" parent="." instance=ExtResource("4")]
+
+[node name="HiddenCave" parent="." instance=ExtResource("5")]
+
+[node name="Route" type="Node3D" parent="."]
+
+[node name="Market" type="Marker3D" parent="Route"]
+position = Vector3(0,0,-10)
+
+[node name="West" type="Marker3D" parent="Route"]
+position = Vector3(-8,0,-36)
+
+[node name="East" type="Marker3D" parent="Route"]
+position = Vector3(8,0,-36)
+
+[node name="Cave" type="Marker3D" parent="Route"]
+position = Vector3(0,0,-67)
+
+[node name="Home" type="Marker3D" parent="Route"]
+position = Vector3(0,0,0)

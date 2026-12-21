@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[node name="Patrol" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="Team" type="Marker3D" parent="."]
+position = Vector3(0, 0, -7)
+
+[node name="MountainPath" type="Marker3D" parent="."]
+position = Vector3(-13, 0, -16)
+
+[node name="BoarKing" type="Marker3D" parent="."]
+position = Vector3(12, 0, -19)
+
+[node name="Wolves" type="Marker3D" parent="."]
+position = Vector3(3, 0, -32)
+
+[node name="Recipes" type="Marker3D" parent="."]
+position = Vector3(0, 0, -47)
+
+[node name="Exit" type="Marker3D" parent="."]
+position = Vector3(0, 0, -56)
+

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[node name="VolumeReview" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+
+[node name="Lake" type="Marker3D" parent="."]
+position = Vector3(-5, 0, -12)
+
+[node name="Crane" type="Marker3D" parent="."]
+position = Vector3(5, 0, -25)
+
+[node name="Veil" type="Marker3D" parent="."]
+position = Vector3(0, 0, -39)
+
+[node name="Ice" type="Marker3D" parent="."]
+position = Vector3(0, 0, -53)

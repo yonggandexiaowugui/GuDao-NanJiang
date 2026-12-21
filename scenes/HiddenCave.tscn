@@ -1,0 +1,73 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="M2"]
+albedo_color = Color(0.4666666666666667,0.5176470588235295,0.5450980392156862,1)
+
+[sub_resource type="StandardMaterial3D" id="M4"]
+albedo_color = Color(0.8431372549019608,0.6549019607843137,0.37254901960784315,1)
+
+[sub_resource type="StandardMaterial3D" id="M7"]
+albedo_color = Color(0.3254901960784314,0.3764705882352941,0.4117647058823529,1)
+
+[node name="HiddenCave" type="Node3D"]
+
+[node name="Cave" type="Node3D" parent="."]
+
+[node name="Entry" type="CSGBox3D" parent="Cave"]
+position = Vector3(0, 0.006, -61)
+size = Vector3(2, 0.012, 13)
+material = SubResource("M4")
+use_collision = false
+
+[node name="Cliff-1" type="CSGBox3D" parent="Cave"]
+position = Vector3(-10, 3.5, -59)
+size = Vector3(16, 7, 5)
+material = SubResource("M7")
+use_collision = true
+
+[node name="Inner-1" type="CSGBox3D" parent="Cave"]
+position = Vector3(-12, 3.0, -67)
+size = Vector3(13, 6, 11)
+material = SubResource("M2")
+use_collision = true
+
+[node name="Cliff1" type="CSGBox3D" parent="Cave"]
+position = Vector3(10, 3.5, -59)
+size = Vector3(16, 7, 5)
+material = SubResource("M7")
+use_collision = true
+
+[node name="Inner1" type="CSGBox3D" parent="Cave"]
+position = Vector3(12, 3.0, -67)
+size = Vector3(13, 6, 11)
+material = SubResource("M2")
+use_collision = true
+
+[node name="Ceiling" type="CSGBox3D" parent="Cave"]
+position = Vector3(0, 5.5, -65)
+size = Vector3(14, 1, 15)
+material = SubResource("M7")
+use_collision = true
+
+[node name="CaveTitle" type="Label3D" parent="Cave"]
+position = Vector3(0,3.5,-56)
+billboard = 1
+pixel_size = 0.013
+text = "石 缝"
+font_size = 48
+outline_size = 12
+
+[node name="Relic" type="CSGBox3D" parent="Cave"]
+position = Vector3(0, 0.45, -69)
+size = Vector3(2, 0.9, 1)
+material = SubResource("M4")
+use_collision = true
+
+[node name="RelicTitle" type="Label3D" parent="Cave"]
+position = Vector3(0,2,-69)
+billboard = 1
+pixel_size = 0.013
+text = "留影存声"
+font_size = 48
+outline_size = 12
+

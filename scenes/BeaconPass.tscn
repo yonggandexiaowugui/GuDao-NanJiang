@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[node name="BeaconPass" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="Orders" type="Marker3D" parent="."]
+position = Vector3(0, 0, -7)
+
+[node name="LeftField" type="Marker3D" parent="."]
+position = Vector3(-12, 0, -20)
+
+[node name="RightField" type="Marker3D" parent="."]
+position = Vector3(12, 0, -20)
+
+[node name="Gate" type="Marker3D" parent="."]
+position = Vector3(0, 0, -39)
+
+[node name="Recap" type="Marker3D" parent="."]
+position = Vector3(0, 0, -55)
+

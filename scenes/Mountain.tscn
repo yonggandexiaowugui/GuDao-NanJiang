@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[node name="Mountain" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="Paw" type="Marker3D" parent="."]
+position = Vector3(-6, 0, -11)
+
+[node name="Fur" type="Marker3D" parent="."]
+position = Vector3(-13, 0, -22)
+
+[node name="Blood" type="Marker3D" parent="."]
+position = Vector3(1, 0, -33)
+
+[node name="Spring" type="Marker3D" parent="."]
+position = Vector3(0, 0, -51)
+
+[node name="Exit" type="Marker3D" parent="."]
+position = Vector3(0, 0, -56)
+

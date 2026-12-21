@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gu_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "copper_skin"
+title = "铜皮蛊"
+power = 0
+cost = 0
+reach = 0
+description = "催动时皮肤泛黄，增强防御"
